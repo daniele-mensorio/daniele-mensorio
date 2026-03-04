@@ -1,6 +1,6 @@
 # Hi, I'm Daniele 👋
 
-**Data Analytics & AI — Università Vanvitelli · SDU Odense (Erasmus) · EPFL applicant**
+**Data Analytics — Università Vanvitelli · SDU Odense (Erasmus) 
 
 I'm a Data Analytics graduate with a passion for the mathematical foundations of machine learning and optimization. My work spans numerical methods, statistical modelling, deep learning, and combinatorial optimization — always implemented from scratch with a strong emphasis on theory.
 
@@ -11,7 +11,7 @@ I'm a Data Analytics graduate with a passion for the mathematical foundations of
 | | |
 |---|---|
 | **BSc Data Analytics** | Università degli Studi della Campania 'Luigi Vanvitelli' · **110/110 cum laude** |
-| **Erasmus Exchange — MSc AI** | University of Southern Denmark (SDU), Odense · Spring 2025 · **12/12** |
+| **Erasmus Exchange** | University of Southern Denmark (SDU), Odense · Spring 2025 · **12/12** |
 
 ---
 
